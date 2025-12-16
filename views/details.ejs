@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= anime.attributes.canonicalTitle %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<a href="javascript:history.back()">⬅ Back</a>
+
+<h1><%= anime.attributes.canonicalTitle %></h1>
+
+<img src="<%= anime.attributes.posterImage.medium %>">
+
+<p><b>Japanese Title:</b> <%= anime.attributes.titles.ja_jp %></p>
+<p><b>Status:</b> <%= anime.attributes.status %></p>
+<p><b>Rating:</b> <%= anime.attributes.averageRating %></p>
+<p><b>Start Date:</b> <%= anime.attributes.startDate %></p>
+
+<h3>Synopsis</h3>
+<p><%= anime.attributes.synopsis %></p>
+
+</body>
+</html>

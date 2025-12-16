@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kitsu Anime</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>🎌 Kitsu Anime Search</h1>
+
+
+<form method="GET" action="/">
+  <input type="text" name="search" value="<%= search %>" placeholder="Search anime...">
+  <button type="submit">Search</button>
+</form>
+
+<div class="anime-container">
+  <% animeList.forEach(anime => { %>
+    <a href="/anime/<%= anime.id %>" class="anime-card">
+      <img src="<%= anime.attributes.posterImage.small %>">
+      <h3><%= anime.attributes.canonicalTitle %></h3>
+      <p>Rating: <%= anime.attributes.averageRating %></p>
+    </a>
+  <% }) %>
+</div>
+
+<div class="pagination">
+  <% if (offset > 0) { %>
+    <a href="/?search=<%= search %>&offset=<%= offset - limit %>">⬅ Previous</a>
+  <% } %>
+
+  <% if (links.next) { %>
+    <a href="/?search=<%= search %>&offset=<%= offset + limit %>">Next ➡</a>
+  <% } %>
+</div>
+
+</body>
+</html>

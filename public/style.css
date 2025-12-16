@@ -1,0 +1,46 @@
+body {
+  background: #111;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px;
+}
+
+.anime-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.anime-card {
+  background: #222;
+  width: 200px;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+}
+
+.anime-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.pagination a {
+  margin: 10px;
+  padding: 10px 20px;
+  background: #ff4757;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+img {
+  max-width: 300px;
+  border-radius: 10px;
+}
